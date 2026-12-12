@@ -607,10 +607,10 @@
     /* MODALS & TOAST */
     .mig-modal { position: fixed; inset: 0; z-index: 150; background: rgba(12, 9, 7, 0.88); backdrop-filter: blur(8px); display: none; place-items: center; padding: 20px; }
     .mig-modal.is-open { display: grid; }
-    .mig-modal__dialog { position: relative; width: 100%; max-width: 980px; background: #1A1512; color: #fff; border-radius: 22px; border: 1px solid rgba(212, 154, 42, 0.4); overflow: hidden; box-shadow: 0 32px 80px rgba(0, 0, 0, 0.65); max-height: 92vh; display: flex; flex-direction: column; }
+    .mig-modal__dialog { position: relative; width: 100%; max-width: 860px; background: #1A1512; color: #fff; border-radius: 22px; border: 1px solid rgba(212, 154, 42, 0.4); overflow: hidden; box-shadow: 0 32px 80px rgba(0, 0, 0, 0.65); max-height: 92vh; display: flex; flex-direction: column; }
     .mig-modal__close { position: absolute; top: 14px; right: 14px; z-index: 5; width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--brass); background: rgba(20, 17, 15, 0.88); color: #fff; font-size: 20px; cursor: pointer; display: grid; place-items: center; }
     .mig-modal__close:hover { background: var(--terracotta); }
-    .mig-video-frame { aspect-ratio: 16 / 9; width: 100%; background: #000; }
+    .mig-video-frame { aspect-ratio: 16 / 9; width: 100%; max-height: 60vh; flex-shrink: 0; background: #000; }
     .mig-video-frame video, .mig-video-frame iframe { width: 100%; height: 100%; border: 0; object-fit: contain; }
     .theater-story { padding: 20px 24px; display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 20px; overflow-y: auto; }
     .theater-meta-box { padding: 14px; border-radius: 14px; background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(212, 154, 42, 0.25); font-size: 13px; display: grid; gap: 6px; align-content: start; }
@@ -695,10 +695,6 @@
             <img src="WhatsApp%20Image%202026-12-12%20at%205.38.11%20PM.jpeg" alt="Cultural troupe and international stage delegation" />
           </figure>
         </div>
-        <!-- REPLACE: Hero Ambient Stage Video -->
-        <video class="h3d__video-amb" autoplay muted loop playsinline>
-          <source src="WhatsApp%20Video%202026-12-12%20at%202.08.15%20PM.mp4" type="video/mp4" />
-        </video>
         <div class="h3d__overlay"></div>
       </div>
 
@@ -737,14 +733,14 @@
             </a>
             <button type="button" class="h3d__showreel-glass" data-video-trigger="showreel" data-cursor="view" aria-label="Play 2-Minute Global Showreel">
               <div class="h3d__showreel-thumb">
-                <!-- REPLACE: Hero Showreel Thumbnail -->
-                <img src="WhatsApp%20Image%202026-12-12%20at%205.38.22%20PM.jpeg" alt="Sri Go. Na. Swamy live stage performance showreel preview" />
+                <!-- REPLACE: Hero Showreel Thumbnail (Official YouTube: T0ib7V6uI7E) -->
+                <img src="https://i.ytimg.com/vi/T0ib7V6uI7E/hqdefault.jpg" onerror="this.src='WhatsApp%20Image%202026-12-12%20at%205.38.21%20PM.jpeg'" alt="Sri Go. Na. Swamy singing Ammana Maneyinda live on YouTube" />
                 <div class="h3d__showreel-play"><span><i class="fa-solid fa-play"></i></span></div>
               </div>
               <div style="display:flex;justify-content:space-between;align-items:center;">
                 <div>
-                  <span style="display:block;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--brass);">ORIGINAL STAGE FILM</span>
-                  <strong style="font-size:14.5px;">Watch Live Performance Reel</strong>
+                  <span style="display:block;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--brass);">YOUTUBE CONCERT REEL · 06:15</span>
+                  <strong style="font-size:14.5px;">Ammana Maneyinda (Live)</strong>
                 </div>
                 <i class="fa-solid fa-expand" style="color:var(--brass);"></i>
               </div>
@@ -875,34 +871,34 @@
       </svg>
     </div>
 
-    <!-- 2. PERFORMANCE VIDEO VAULT (.mig-stage WITH REAL PHOTOS & REAL MP4S) -->
+    <!-- 2. PERFORMANCE VIDEO VAULT (.mig-stage POWERED BY OFFICIAL YOUTUBE: youtube.com/user/gonaswamy) -->
     <section class="sec sec--dark" id="vault">
       <div class="wrap">
         <div class="sec-head">
-          <p class="eyebrow">Performance Video Vault</p>
-          <h2 class="sec-title">Live Stages &amp; <em>Original Films</em></h2>
-          <p class="sec-sub">Select any stage film or cultural reel to watch Sri Go. Na. Swamy’s original video recordings in the full-screen theater player.</p>
+          <p class="eyebrow">Performance Video Vault · @gonaswamy</p>
+          <h2 class="sec-title">Live Stages &amp; <em>YouTube Archives</em></h2>
+          <p class="sec-sub">Select any performance from Sri Go. Na. Swamy’s official YouTube archive (<a href="https://www.youtube.com/user/gonaswamy" target="_blank" rel="noopener noreferrer" style="color:var(--brass);text-decoration:underline;">youtube.com/user/gonaswamy</a>) to stream in the full-screen theater player.</p>
         </div>
 
         <div class="mig-stage" id="celebStage">
           <div class="mig-stage__main">
-            <div class="mig-stage__viewport" id="stageViewportTrigger" data-cursor="view" role="button" tabindex="0" aria-label="Open current reel in Video Theater">
+            <div class="mig-stage__viewport" id="stageViewportTrigger" data-cursor="view" role="button" tabindex="0" aria-label="Open current YouTube reel in Video Theater">
               <figure class="mig-stage__slide is-active" data-vid="featured-festival">
-                <img src="WhatsApp%20Image%202026-12-12%20at%205.38.21%20PM.jpeg" alt="Sri Go. Na. Swamy singing live in concert spotlight" />
+                <img src="https://i.ytimg.com/vi/5FpYFUyh1YY/hqdefault.jpg" onerror="this.src='WhatsApp%20Image%202026-12-12%20at%205.38.21%20PM.jpeg'" alt="Karnataka Cultural Utsava full stage concert by Sri Go. Na. Swamy" />
               </figure>
               <figure class="mig-stage__slide" data-vid="ballad-story">
-                <img src="WhatsApp%20Image%202026-12-12%20at%205.38.22%20PM.jpeg" alt="Bhava Janapada Zhenkara live vocal performance" />
+                <img src="https://i.ytimg.com/vi/08Jm2oBLErE/hqdefault.jpg" onerror="this.src='WhatsApp%20Image%202026-12-12%20at%205.38.22%20PM.jpeg'" alt="Maduveya Hallihadu traditional village wedding folk recital" />
               </figure>
               <figure class="mig-stage__slide" data-vid="vishwa-sammelana">
-                <img src="WhatsApp%20Image%202026-12-12%20at%205.38.09%20PM.jpeg" alt="8th Vishwa Kannada Sammelana 2025 stage" />
+                <img src="https://i.ytimg.com/vi/fiJ7Kc6IruA/hqdefault.jpg" onerror="this.src='WhatsApp%20Image%202026-12-12%20at%205.38.09%20PM.jpeg'" alt="Jaggannaka Hassan harmonium and tabla folk recital on Ayush TV" />
               </figure>
               <figure class="mig-stage__slide" data-vid="rural-field">
-                <img src="WhatsApp%20Image%202026-12-12%20at%205.38.13%20PM.jpeg" alt="Suggi Sankranthi Janapada cultural festival" />
+                <img src="https://i.ytimg.com/vi/oaWUJ0wvfZw/hqdefault.jpg" onerror="this.src='WhatsApp%20Image%202026-12-12%20at%205.38.13%20PM.jpeg'" alt="Ayush TV Janapada ensemble concert broadcast" />
               </figure>
               <figure class="mig-stage__slide" data-vid="press-interview">
-                <img src="WhatsApp%20Image%202026-12-12%20at%205.38.33%20PM.jpeg" alt="International award and cultural felicitation" />
+                <img src="https://i.ytimg.com/vi/NApNRsBASfE/hqdefault.jpg" onerror="this.src='WhatsApp%20Image%202026-12-12%20at%205.38.33%20PM.jpeg'" alt="Sri Go. Na. Swamy live stage concert in Japan international program" />
               </figure>
-              <span class="mig-stage__dur-pill" id="stageDurationPill">01:52</span>
+              <span class="mig-stage__dur-pill" id="stageDurationPill">10:00</span>
               <div class="mig-stage__play-overlay">
                 <span class="mig-stage__play-circle"><i class="fa-solid fa-play"></i></span>
               </div>
@@ -910,8 +906,8 @@
 
             <div class="mig-stage__footer">
               <div class="mig-stage__caption">
-                <strong id="stageCaptionTitle">Bhava Janapada Zhenkara — Live Concert</strong>
-                <span id="stageCaptionSub">Featured Stage Film · Original MP4 Recording</span>
+                <strong id="stageCaptionTitle">Karnataka Cultural Utsava — Full Concert</strong>
+                <span id="stageCaptionSub">Featured YouTube Concert · 11.2K+ Views · Hampi Stage</span>
               </div>
               <div class="mig-stage__controls">
                 <button type="button" class="mig-rail__btn" id="stageOpenModalBtn" aria-label="Launch Fullscreen Theater"><i class="fa-solid fa-expand"></i></button>
@@ -923,28 +919,28 @@
 
           <div class="mig-stage__list" role="tablist" aria-label="Select Video Vault Reel">
             <button type="button" class="mig-stage__tab is-active" data-stage="0">
-              <span class="mig-stage__thumb"><img src="WhatsApp%20Image%202026-12-12%20at%205.38.21%20PM.jpeg" alt="" /><i class="fa-solid fa-play"></i></span>
-              <div class="mig-stage__tab-text"><strong>Bhava Janapada Zhenkara — Live</strong><span>Featured Stage Film · Original MP4</span></div>
+              <span class="mig-stage__thumb"><img src="https://i.ytimg.com/vi/5FpYFUyh1YY/hqdefault.jpg" onerror="this.src='WhatsApp%20Image%202026-12-12%20at%205.38.21%20PM.jpeg'" alt="" /><i class="fa-solid fa-play"></i></span>
+              <div class="mig-stage__tab-text"><strong>Karnataka Cultural Utsava Live</strong><span>YouTube · 10:00 · 11.2K+ Views</span></div>
               <i class="mig-stage__tab-bar"></i>
             </button>
             <button type="button" class="mig-stage__tab" data-stage="1">
-              <span class="mig-stage__thumb"><img src="WhatsApp%20Image%202026-12-12%20at%205.38.22%20PM.jpeg" alt="" /><i class="fa-solid fa-play"></i></span>
-              <div class="mig-stage__tab-text"><strong>Oral Ballad Vocal Recital</strong><span>Janapada Storytelling · Original MP4</span></div>
+              <span class="mig-stage__thumb"><img src="https://i.ytimg.com/vi/08Jm2oBLErE/hqdefault.jpg" onerror="this.src='WhatsApp%20Image%202026-12-12%20at%205.38.22%20PM.jpeg'" alt="" /><i class="fa-solid fa-play"></i></span>
+              <div class="mig-stage__tab-text"><strong>Maduveya Hallihadu — Folk Suite</strong><span>Traditional Village Wedding Ballad · 06:41</span></div>
               <i class="mig-stage__tab-bar"></i>
             </button>
             <button type="button" class="mig-stage__tab" data-stage="2">
-              <span class="mig-stage__thumb"><img src="WhatsApp%20Image%202026-12-12%20at%205.38.09%20PM.jpeg" alt="" /><i class="fa-solid fa-play"></i></span>
-              <div class="mig-stage__tab-text"><strong>8th Vishwa Kannada Sammelana</strong><span>2025 Grand Stage · Original Reel</span></div>
+              <span class="mig-stage__thumb"><img src="https://i.ytimg.com/vi/fiJ7Kc6IruA/hqdefault.jpg" onerror="this.src='WhatsApp%20Image%202026-12-12%20at%205.38.09%20PM.jpeg'" alt="" /><i class="fa-solid fa-play"></i></span>
+              <div class="mig-stage__tab-text"><strong>Jaggannaka Hassan — Ayush TV</strong><span>Harmonium &amp; Tabla Recital · 13:01</span></div>
               <i class="mig-stage__tab-bar"></i>
             </button>
             <button type="button" class="mig-stage__tab" data-stage="3">
-              <span class="mig-stage__thumb"><img src="WhatsApp%20Image%202026-12-12%20at%205.38.13%20PM.jpeg" alt="" /><i class="fa-solid fa-play"></i></span>
-              <div class="mig-stage__tab-text"><strong>Suggi Sankranthi &amp; School Seva</strong><span>Folk Festival &amp; Guruvandana</span></div>
+              <span class="mig-stage__thumb"><img src="https://i.ytimg.com/vi/oaWUJ0wvfZw/hqdefault.jpg" onerror="this.src='WhatsApp%20Image%202026-12-12%20at%205.38.13%20PM.jpeg'" alt="" /><i class="fa-solid fa-play"></i></span>
+              <div class="mig-stage__tab-text"><strong>Janapada Ensemble Broadcast</strong><span>Ayush TV Stage Program · 07:14</span></div>
               <i class="mig-stage__tab-bar"></i>
             </button>
             <button type="button" class="mig-stage__tab" data-stage="4">
-              <span class="mig-stage__thumb"><img src="WhatsApp%20Image%202026-12-12%20at%205.38.33%20PM.jpeg" alt="" /><i class="fa-solid fa-play"></i></span>
-              <div class="mig-stage__tab-text"><strong>Global Awards &amp; USA Tour</strong><span>International Felicitation Reel</span></div>
+              <span class="mig-stage__thumb"><img src="https://i.ytimg.com/vi/NApNRsBASfE/hqdefault.jpg" onerror="this.src='WhatsApp%20Image%202026-12-12%20at%205.38.33%20PM.jpeg'" alt="" /><i class="fa-solid fa-play"></i></span>
+              <div class="mig-stage__tab-text"><strong>Japan International Stage Program</strong><span>Global Tour Live Clip · 00:44</span></div>
               <i class="mig-stage__tab-bar"></i>
             </button>
           </div>
@@ -1476,7 +1472,7 @@
         <h2 class="mig-footer__heading">Highlights</h2>
         <div class="mig-footer__divider"></div>
         <div class="mig-footer__social">
-          <a href="#vault" aria-label="Videos"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://www.youtube.com/user/gonaswamy" target="_blank" rel="noopener noreferrer" aria-label="Official YouTube Channel"><i class="fa-brands fa-youtube"></i></a>
           <a href="#archive" aria-label="Audio"><i class="fa-solid fa-music"></i></a>
           <a href="#community" aria-label="Guild"><i class="fa-solid fa-people-group"></i></a>
           <a href="#bookings" aria-label="Book"><i class="fa-solid fa-calendar-check"></i></a>
@@ -1513,6 +1509,7 @@
           <div><strong style="color:var(--brass);">Location:</strong> <span id="theaterLocation"></span></div>
           <div><strong style="color:var(--brass);">Event / Archive:</strong> <span id="theaterYear"></span></div>
           <div><strong style="color:var(--brass);">Craft:</strong> <span id="theaterInstruments"></span></div>
+          <div style="margin-top:8px;"><a id="theaterYoutubeLink" href="https://www.youtube.com/user/gonaswamy" target="_blank" rel="noopener noreferrer" style="color:var(--brass);font-weight:700;text-decoration:underline;display:inline-flex;align-items:center;gap:6px;"><i class="fa-brands fa-youtube"></i> Open on YouTube Channel &rarr;</a></div>
         </div>
       </div>
     </div>
@@ -1811,14 +1808,68 @@
       document.getElementById('tourNextBtn').addEventListener('click', function () { activePhotoIdx = (activePhotoIdx + 1) % activeTourStop.photos.length; renderTourStory(); });
       renderMapPinsAndChips(); renderTourStory();
 
-      /* 4. PERFORMANCE VIDEO VAULT (100% USER REAL MP4S) */
+      /* 4. PERFORMANCE VIDEO VAULT (OFFICIAL YOUTUBE: youtube.com/user/gonaswamy) */
       var VIDEO_CATALOG = {
-        'showreel': { tag: 'Global Showreel · Original Video', title: 'Sri Go. Na. Swamy — Live Performance Showreel', story: 'Original concert and tour highlights featuring Sri Go. Na. Swamy performing Janapada songs across international and home stages.', location: 'Karnataka & International Tour', year: '2025–2026 · Original Recording', instruments: 'Lead Janapada Vocal & Ensemble', dur: '02:14', src: 'WhatsApp%20Video%202026-12-12%20at%202.08.15%20PM.mp4' },
-        'featured-festival': { tag: 'Featured Concert Film', title: 'Bhava Janapada Zhenkara — Live', story: 'Original stage concert film showcasing dynamic folk singing, rhythmic call-and-response, and audience energy.', location: 'Concert Stage', year: '2025 · Original MP4', instruments: 'Vocal, Dappu, Ensemble', dur: '01:52', src: 'WhatsApp%20Video%202026-12-12%20at%202.08.15%20PM%20%281%29.mp4' },
-        'ballad-story': { tag: 'Oral Ballad Recital', title: 'Oral Ballad Vocal Recital', story: 'Expressive folk storytelling passed down from Sugaturu, Kolar — bridging rural narrative and concert stages.', location: 'Karnataka & Tour', year: 'Original MP4', instruments: 'Ektara, Voice, Folk Percussion', dur: '00:48', src: 'WhatsApp%20Video%202026-12-12%20at%202.08.26%20PM.mp4' },
-        'vishwa-sammelana': { tag: '8th Vishwa Kannada Sammelana', title: '8th Vishwa Kannada Sammelana Showcase', story: 'Highlights from the 2025 Bhava Janapada Zhenkara main stage presentation.', location: 'Bengaluru / Global Gathering', year: 'Feb 2025', instruments: 'Full Janapada Ensemble', dur: '02:14', src: 'WhatsApp%20Video%202026-12-12%20at%202.08.15%20PM.mp4' },
-        'rural-field': { tag: 'Suggi Sankranthi & School Seva', title: 'Suggi Sankranthi & Sabarmati Guruvandana', story: 'Celebrating harvest folk festivals and school Guruvandana cultural programs with students and village elders.', location: 'Karnataka Villages', year: 'Cultural Seva', instruments: 'Folk Choir & Percussion', dur: '01:52', src: 'WhatsApp%20Video%202026-12-12%20at%202.08.15%20PM%20%281%29.mp4' },
-        'press-interview': { tag: 'Global Honors & Tours', title: 'International Felicitation & USA Tour', story: 'Moments from international award stages, Shanghai, Bangkok, Singapore, and North America cultural tours.', location: '70+ Nations', year: 'Tour Archive', instruments: 'Cultural Diplomacy', dur: '00:48', src: 'WhatsApp%20Video%202026-12-12%20at%202.08.26%20PM.mp4' }
+        'showreel': {
+          tag: 'Official YouTube · 10.7K+ Views',
+          title: '"Ammana Maneyinda" — Live Concert Showcase',
+          story: 'Signature Janapada concert performance of "Ammana Maneyinda" by Sri Go. Na. Swamy from his official @gonaswamy YouTube channel.',
+          location: 'Live Concert Stage',
+          year: 'May 2024 · YouTube Showcase',
+          instruments: 'Lead Janapada Vocal & Ensemble',
+          dur: '06:15',
+          externalUrl: 'https://www.youtube.com/watch?v=T0ib7V6uI7E'
+        },
+        'featured-festival': {
+          tag: 'Featured YouTube Concert · 11.2K+ Views',
+          title: 'Karnataka Cultural Utsava — Full Concert',
+          story: 'One of Sri Go. Na. Swamy’s highest-viewed stage concerts against the Hampi heritage backdrop — delivering classical Karnataka Janapada anthems.',
+          location: 'Hampi Stage · Cultural Utsava',
+          year: 'Channel Favorite · 11.2K+ Views',
+          instruments: 'Lead Vocal, Choir & Folk Percussion',
+          dur: '10:00',
+          externalUrl: 'https://www.youtube.com/watch?v=5FpYFUyh1YY'
+        },
+        'ballad-story': {
+          tag: 'Oral Wedding Ballad · 2.3K+ Views',
+          title: '"Maduveya Hallihadu" — Village Wedding Suite',
+          story: 'Traditional Kannada village wedding song ("Maduveya Hallihadu") staged with a Warli-painted rural house backdrop and acoustic ensemble.',
+          location: 'Warli Heritage Stage',
+          year: 'Folk Archive · 2.3K+ Views',
+          instruments: 'Sangeetha, Harmonium, Tabla & Chorus',
+          dur: '06:41',
+          externalUrl: 'https://www.youtube.com/watch?v=08Jm2oBLErE'
+        },
+        'vishwa-sammelana': {
+          tag: 'Ayush TV Special · Full Recital',
+          title: 'Jaggannaka Hassan — Harmonium & Tabla Recital',
+          story: 'Full 13-minute Janapada vocal and harmonium recital from Ayush TV’s Jaggannaka Hassan cultural broadcast.',
+          location: 'Hassan, Karnataka · Ayush TV',
+          year: 'Apr 2026 · Broadcast Recital',
+          instruments: 'Harmonium, Tabla & Janapada Vocal',
+          dur: '13:01',
+          externalUrl: 'https://www.youtube.com/watch?v=fiJ7Kc6IruA'
+        },
+        'rural-field': {
+          tag: 'Ensemble Broadcast · Apr 2026',
+          title: 'Janapada Ensemble Concert — Ayush TV',
+          story: 'Recent 2026 television concert bringing together co-vocalists and percussionists in tribute to Sri Go. Na. Swamy’s lifelong Janapada journey.',
+          location: 'Karnataka Television Stage',
+          year: 'Apr 2026 · 1.3K+ Views',
+          instruments: 'Vocal Quartet & Folk Percussion',
+          dur: '07:14',
+          externalUrl: 'https://www.youtube.com/watch?v=oaWUJ0wvfZw'
+        },
+        'press-interview': {
+          tag: 'Global Tour · Japan Stage',
+          title: 'Japan International Cultural Program — Live Clip',
+          story: 'Live international stage appearance in Japan carrying Karnataka’s folk rhythms to global audiences.',
+          location: 'Japan International Stage',
+          year: 'Apr 2023 · Global Tour Archive',
+          instruments: 'International Concert Vocal',
+          dur: '00:44',
+          externalUrl: 'https://www.youtube.com/watch?v=NApNRsBASfE'
+        }
       };
 
       var stageSlides = document.querySelectorAll('#celebStage .mig-stage__slide');
@@ -1860,9 +1911,11 @@
         document.getElementById('theaterLocation').textContent = data.location;
         document.getElementById('theaterYear').textContent = data.year;
         document.getElementById('theaterInstruments').textContent = data.instruments;
+        var ytLinkEl = document.getElementById('theaterYoutubeLink');
+        if (ytLinkEl) ytLinkEl.href = data.externalUrl || 'https://www.youtube.com/user/gonaswamy';
         var yt = extractYouTubeEmbed(data.externalUrl);
         if (yt) {
-          theaterPlayerContainer.innerHTML = '<iframe src="' + yt + '" title="' + data.title + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
+          theaterPlayerContainer.innerHTML = '<iframe src="' + yt + '" title="' + data.title.replace(/"/g, '&quot;') + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
         } else {
           theaterPlayerContainer.innerHTML = '<video controls autoplay playsinline><source src="' + data.src + '" type="video/mp4" /></video>';
         }
@@ -2041,7 +2094,7 @@
             var a = artistsList.find(function (x) { return x.id === btn.dataset.sample; });
             if (!a) return;
             var fb = VIDEO_CATALOG[a.fallbackVideoId || 'featured-festival'];
-            openVideoModal({ tag: 'Janapada Artists Guild', title: a.name + ' — Performance Sample', story: 'Part of the Janapada Artists Community Hub. Crafts: ' + a.crafts.join(', '), location: a.location, year: 'Verified Guild Member', instruments: a.crafts.join(', '), src: fb.src, externalUrl: a.videoUrl || '' });
+            openVideoModal({ tag: 'Janapada Artists Guild', title: a.name + ' — Performance Sample', story: 'Part of the Janapada Artists Community Hub. Crafts: ' + a.crafts.join(', '), location: a.location, year: 'Verified Guild Member', instruments: a.crafts.join(', '), src: fb.src || '', externalUrl: a.videoUrl || fb.externalUrl || '' });
           });
         });
       }
